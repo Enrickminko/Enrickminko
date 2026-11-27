@@ -8,9 +8,9 @@
 <br/>
 
 
-I am **Silinou Schneider (Enrick Minko)**, a Full-Stack Software Engineer specializing in **Python** and **React**. I design, build, and deploy robust digital architectures—ranging from high-performance **monolithic applications** to distributed **microservices ecosystems**.
+I am **Silinou Schneider (Enrick Minko)**, a Full-Stack Software Engineer specializing in **Python** and **React**. I design, build, and deploy robust digital architectures ranging from high-performance **monolithic applications** to distributed **microservices ecosystems**.
 
-- **Core Expertise:** Backend engineering with Python (Django / FastAPI), modern reactive frontends with React & TypeScript, and containerized deployments.
+- **Core Expertise:** Backend engineering with Python, modern reactive frontends with React & TypeScript, and containerized deployments.
 - **Architecture:** Designing scalable monoliths for rapid iteration and refactoring complex systems into resilient microservices.
 - **Engineering Mindset:** Clean code, API security, database optimization, and high-precision UI/UX execution.
 
