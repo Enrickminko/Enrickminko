@@ -1,0 +1,34 @@
+name: GitHub Metrics (Public & Private)
+on:
+  schedule:
+    - cron: "0 0 * * *" # Mise à jour automatique tous les jours à minuit
+  workflow_dispatch:    # Permet de le lancer manuellement depuis l'onglet Actions
+  push:
+    branches: [main, master]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate Overview & Streak Stats (Public + Private)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Enrickminko
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Africa/Douala
+          config_output: svg
+          repositories_affiliations: owner, collaborator, organization_member
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used
+          plugin_followup: yes
+          plugin_followup_sections: user
+          use_mocked_data: no
