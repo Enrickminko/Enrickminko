@@ -1,4 +1,3 @@
-
 <div align="center">
   <a href="https://github.com/Enrickminko">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=Welcome+back+to+Enrick+Minko's+Workspace;Full-Stack+Software+Engineer+%7C+Python+%26+React;Architecting+Microservices+%26+Monolithic+Systems;Building+Scalable+Web+Apps+%26+FinTech+Solutions" alt="Typing SVG" />
@@ -7,7 +6,6 @@
 
 <br/>
 
-
 I am **MINKO PLEHEU SILINOU ENRICK SCHNEIDER**, a Full-Stack Software Engineer specializing in **Python** and **React**. I design, build, and deploy robust digital architectures ranging from high-performance **monolithic applications** to distributed **microservices ecosystems**.
 
 - **Core Expertise:** Backend engineering with Python, modern reactive frontends with React & TypeScript, and containerized deployments.
@@ -15,8 +13,6 @@ I am **MINKO PLEHEU SILINOU ENRICK SCHNEIDER**, a Full-Stack Software Engineer s
 - **Engineering Mindset:** Clean code, API security, database optimization, and high-precision UI/UX execution.
 
 ---
-
-
 
 **Languages & Frameworks**
 <p align="left">
@@ -42,15 +38,12 @@ I am **MINKO PLEHEU SILINOU ENRICK SCHNEIDER**, a Full-Stack Software Engineer s
 
 ---
 
-
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Enrickminko&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Enrickminko&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics (Public & Private)" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enrickminko&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="175" src="https://streak-stats.demolab.com?user=Enrickminko&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
